@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://rheehose.com/"><strong>리라이프</strong></a> ·
+  <a href="https://rhee.life/"><strong>리메인</strong></a> ·
+  <a href="https://iristheme.rhee.life/"><strong>더 아이리스 플랫폼</strong></a>
+</p>
+
 ![AX, 더 놀라운 혁신으로](./images/ax.svg)
 
 <div align="center">
@@ -6,7 +12,7 @@
 
 **가능성을 구현하는 Creator**
 
-[포트폴리오](https://www.rheehose.com/) · [rhee.life](https://rhee.life) · [기록](https://www.rheehose.com/blog) · [저장소 전체](https://github.com/hslcrb?tab=repositories) · [연락](https://www.rheehose.com/contact)
+[기록](https://www.rheehose.com/blog) · [저장소 전체](https://github.com/hslcrb?tab=repositories) · [연락](https://www.rheehose.com/contact)
 
 <img alt="GitHub 팔로워" src="https://img.shields.io/github/followers/hslcrb?style=flat-square&amp;label=followers&amp;logo=github&amp;color=555555"> <img alt="GitHub 시작" src="https://img.shields.io/badge/since-2024.07-555555?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Rhee Creative" src="https://img.shields.io/badge/Rhee%20Creative-Suwon%2C%20Korea-555555?style=flat-square&amp;logo=googlemaps&amp;logoColor=white">
 
