@@ -4,6 +4,13 @@
   <a href="https://iristheme.rhee.life/"><strong>더 아이리스 플랫폼</strong></a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hslcrb&amp;bg_color=00000000&amp;color=8b949e&amp;line=58a6ff&amp;point=ffffff&amp;area=true&amp;area_color=1f6feb&amp;hide_border=true">
+    <img alt="최근 31일의 일별 GitHub 기여 그래프" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hslcrb&amp;bg_color=00000000&amp;color=57606a&amp;line=0969da&amp;point=1f2328&amp;area=true&amp;area_color=54aeff&amp;hide_border=true">
+  </picture>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./images/profile-hero-dark.svg">
   <img src="./images/profile-hero.svg" alt="Rheehose. 만들고, 살피고, 다시 고칩니다. 화면과 도구를 다루는 작업을 표현한 그래픽" width="1200">
@@ -106,17 +113,8 @@ TTF, OTF, WOFF, WOFF2를 파일 업로드 없이 브라우저에서 변환합니
 
 ## GitHub 활동
 
-<a href="https://github.com/hslcrb#contributions">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./images/contributions-2026-12-11-dark.svg">
-    <img src="./images/contributions-2026-12-11.svg" alt="2026년 12월 11일 GitHub 공식 기여 달력 스냅샷. 표시 기간 2025년 12월 7일부터 2026년 12월 11일까지, 총 29,521회." width="1200">
-  </picture>
-</a>
-
-2026년 12월 11일 공식 달력에서 읽은 기록입니다. 위 그림은 날짜가 고정된 스냅샷이며 자동 갱신되지 않습니다. [현재 기여 기록](https://github.com/hslcrb#contributions) · [날짜별 원자료](docs/profile/contributions-2026-12-11.json)
-
 <details>
-<summary>외부 서비스 활동 그래프 펼치기</summary>
+<summary>연속 활동 기록 펼치기</summary>
 
 <p align="center">
   <picture>
@@ -125,14 +123,7 @@ TTF, OTF, WOFF, WOFF2를 파일 업로드 없이 브라우저에서 변환합니
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hslcrb&amp;bg_color=00000000&amp;color=8b949e&amp;line=58a6ff&amp;point=ffffff&amp;area=true&amp;area_color=1f6feb&amp;hide_border=true">
-    <img alt="최근 31일의 일별 GitHub 기여 그래프" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hslcrb&amp;bg_color=00000000&amp;color=57606a&amp;line=0969da&amp;point=1f2328&amp;area=true&amp;area_color=54aeff&amp;hide_border=true">
-  </picture>
-</p>
-
-GitHub 기여 데이터를 바탕으로 외부 서비스가 그리는 그래프입니다. 최신 집계는 [GitHub 공식 기여 기록](https://github.com/hslcrb#contributions)에서 볼 수 있습니다. 기여 수는 참여 기록이며 작업의 품질을 평가하는 점수로 쓰지 않습니다.
+연속 활동 통계는 외부 서비스가 표시합니다. 공식 기여 기록은 [GitHub 프로필](https://github.com/hslcrb#contributions)에서 확인할 수 있습니다.
 
 </details>
 
