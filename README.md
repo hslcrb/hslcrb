@@ -116,7 +116,7 @@ TTF, OTF, WOFF, WOFF2를 파일 업로드 없이 브라우저에서 변환합니
 2026년 12월 11일 공식 달력에서 읽은 기록입니다. 위 그림은 날짜가 고정된 스냅샷이며 자동 갱신되지 않습니다. [현재 기여 기록](https://github.com/hslcrb#contributions) · [날짜별 원자료](docs/profile/contributions-2026-12-11.json)
 
 <details>
-<summary>실시간 외부 활동 그래프 펼치기</summary>
+<summary>외부 서비스 활동 그래프 펼치기</summary>
 
 <p align="center">
   <picture>
