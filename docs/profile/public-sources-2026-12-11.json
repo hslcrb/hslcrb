@@ -1,0 +1,44 @@
+[
+  {
+    "repository": "hslcrb/playtheclipse",
+    "private": false,
+    "default_branch": "main",
+    "readme_blob": "0c6ecc775ea76a562ad85a8402eb00928b346d66",
+    "readme_url": "https://github.com/hslcrb/playtheclipse/blob/main/README.md"
+  },
+  {
+    "repository": "hslcrb/wayglass",
+    "private": false,
+    "default_branch": "main",
+    "readme_blob": "ad8940da99cc521b9e21a1e7728b747c84c818e5",
+    "readme_url": "https://github.com/hslcrb/wayglass/blob/main/README.md"
+  },
+  {
+    "repository": "hslcrb/korea-cities-characters",
+    "private": false,
+    "default_branch": "main",
+    "readme_blob": "23991fb3e20faca27dd7bdd70d3bc252ee1e4cab",
+    "readme_url": "https://github.com/hslcrb/korea-cities-characters/blob/main/README.md"
+  },
+  {
+    "repository": "hslcrb/theswitcher",
+    "private": false,
+    "default_branch": "main",
+    "readme_blob": "8844cb7a7f38716c93c6fe6a994b817f9cad5d33",
+    "readme_url": "https://github.com/hslcrb/theswitcher/blob/main/README.md"
+  },
+  {
+    "repository": "hslcrb/jsonote",
+    "private": false,
+    "default_branch": "main",
+    "readme_blob": "f9c63c559fd3a70fb73136beabb53c625e90518d",
+    "readme_url": "https://github.com/hslcrb/jsonote/blob/main/README.md"
+  },
+  {
+    "repository": "hslcrb/mcp-for-hanbom",
+    "private": false,
+    "default_branch": "main",
+    "readme_blob": "2301767635451f4e66d4ab3dd805701ba4712c97",
+    "readme_url": "https://github.com/hslcrb/mcp-for-hanbom/blob/main/README.md"
+  }
+]

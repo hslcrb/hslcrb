@@ -4,144 +4,146 @@
   <a href="https://iristheme.rhee.life/"><strong>더 아이리스 플랫폼</strong></a>
 </p>
 
-![AX, 더 놀라운 혁신으로](./images/ax.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/profile-hero-dark.svg">
+  <img src="./images/profile-hero.svg" alt="Rheehose. 만들고, 살피고, 다시 고칩니다. 화면과 도구를 다루는 작업을 표현한 그래픽" width="1200">
+</picture>
 
-<div align="center">
- 
 # 이호세 · Rheehose
 
-**가능성을 구현하는 Creator**
+**화면을 설계하고, 브라우저와 로컬에서 쓰는 도구를 만듭니다.**
 
-[기록](https://www.rheehose.com/blog) · [저장소 전체](https://github.com/hslcrb?tab=repositories) · [연락](https://www.rheehose.com/contact)
+Figma로 흐름을 그리고 코드로 구현합니다. Java 실습 환경을 브라우저로 옮기고, 폰트 파일을 기기 안에서 변환하고, 웹페이지를 아카이브로 남기는 작업을 하고 있습니다. 글자와 화면의 모양을 다루는 일부터 그 뒤에서 돌아가는 저장과 실행까지, 직접 만들어 보며 관심을 넓혀 갑니다.
 
-<img alt="GitHub 팔로워" src="https://img.shields.io/github/followers/hslcrb?style=flat-square&amp;label=followers&amp;logo=github&amp;color=555555"> <img alt="GitHub 시작" src="https://img.shields.io/badge/since-2024.07-555555?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Rhee Creative" src="https://img.shields.io/badge/Rhee%20Creative-Suwon%2C%20Korea-555555?style=flat-square&amp;logo=googlemaps&amp;logoColor=white">
+결과물 옆에는 개발기를 남깁니다. 무엇을 바꿨는지, 어떤 선택을 했는지, 어디까지 확인했는지 함께 볼 수 있도록 하기 위해서입니다. 만들어 둔 것과 다시 고쳐 온 과정을 이곳에 모았습니다.
 
-</div>
+[대표 작업](#대표-작업) · [포트폴리오](https://iristheme.rhee.life/) · [기록](https://www.rheehose.com/blog) · [연락](https://www.rheehose.com/contact)
 
-## 소개
+## 대표 작업
 
-가능성을 구현하는 크리에이터 이호세입니다.
-세상에 대한 변화의 시도는 점근선과 같아도 우리는 그것을 놓아서는 안됩니다.
-점근선이 수평선이 될 때까지 문제의 해결을 위하여
-1%의 시간마다 1%를 해결해가는
-이호세입니다. 
+### PlayTheClipse
 
-## 기술 스택
-
-**언어**
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black"> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square&amp;logo=openjdk&amp;logoColor=white"> <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Rust" src="https://img.shields.io/badge/Rust-30363D?style=flat-square&amp;logo=rust&amp;logoColor=white"> <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&amp;logo=c&amp;logoColor=black"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white">
-
-**프론트엔드**
-<img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-30363D?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white"> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-30363D?style=flat-square&amp;logo=threedotjs&amp;logoColor=white"> <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white"> <img alt="Electron" src="https://img.shields.io/badge/Electron-47848F?style=flat-square&amp;logo=electron&amp;logoColor=white">
-
-**백엔드와 데이터**
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white"> <img alt="MCP" src="https://img.shields.io/badge/MCP-555555?style=flat-square&amp;logoColor=white"> <img alt="WebAssembly" src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&amp;logo=webassembly&amp;logoColor=white">
-
-**인프라와 도구**
-<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white"> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-30363D?style=flat-square&amp;logo=vercel&amp;logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white"> <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&amp;logo=figma&amp;logoColor=white"> <img alt="Blender" src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&amp;logo=blender&amp;logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black">
-
-## 대표 프로젝트
-
-### 1. PlayTheClipse · 브라우저에서 도는 Eclipse 워크벤치
-
-JDK, Eclipse, Oracle, Tomcat을 설치하지 않아도 Java와 JSP 실습이 그대로 돌아가게 만들었습니다. Eclipse Compiler for Java 3.26.0이 Wasm JVM 안에서 `.java`를 컴파일하고, CheerpJ 4.3이 `main`을 실행합니다. `jdbc:oracle:thin:@localhost:1521:xe` 주소로 실제 JDBC 드라이버가 붙고, `.jsp`는 서블릿으로 바뀌어 HTML을 돌려줍니다. 서버는 없습니다.
+Java와 JSP를 실습하기 위해 JDK와 개발 도구를 먼저 설치해야 하는 과정을 브라우저로 옮겼습니다. Java를 컴파일하고 실행하는 워크벤치에 Oracle 문법 호환 교육용 SQL 엔진과 JDBC, 서블릿·JSP 실행 흐름을 연결했습니다. 실제 Oracle 서버를 띄우는 방식은 아니며, 지원하는 Java·SQL·JSP 범위는 프로젝트 문서에 적었습니다.
 
 `Java` `WebAssembly` `JSP` `SQL`
-[실행](https://hslcrb.github.io/playtheclipse/) · [소스](https://github.com/hslcrb/playtheclipse) · [개발기](https://github.com/hslcrb/playtheclipse/blob/main/docs/DEVLOG.md) · EPL-2.0
 
-### 2. Wayglass · 웹 아카이버와 로컬 리플레이
+[실행](https://hslcrb.github.io/playtheclipse/) · [소스](https://github.com/hslcrb/playtheclipse) · [개발기](https://github.com/hslcrb/playtheclipse/blob/main/docs/DEVLOG.md)
 
-Heritrix 3.19.0으로 페이지를 긁고, Rust 코어가 WARC와 WACZ로 묶습니다. 만든 `.wacz` 파일은 다른 기기, 다른 도구에서도 그대로 재생됩니다. 아카이브 자체가 원본이 되도록 옆에 데이터베이스를 두지 않았습니다. CLI는 모든 명령이 `--json` 한 덩어리를 표준출력으로 내고 종료 코드가 문서에 고정되어 있어, 사람과 에이전트가 같은 방식으로 부를 수 있습니다.
+### Wayglass
 
-`Rust` `Heritrix` `WACZ` `Tauri`
-[릴리스 v0.1.0](https://github.com/hslcrb/wayglass/releases/tag/v0.1.0) · [소스](https://github.com/hslcrb/wayglass) · [개발기](https://github.com/hslcrb/wayglass/blob/main/docs/DEVLOG.md) · MIT
+페이지를 수집해 WARC와 WACZ로 묶고, 저장된 자료를 로컬에서 다시 열어 보는 웹 아카이버입니다. Rust 코어와 Heritrix를 사용합니다. 별도 데이터베이스에만 남은 정보 때문에 아카이브를 옮기기 어려워지지 않도록 파일 자체에 자료를 담았습니다. CLI는 JSON 출력과 종료 코드를 문서화해 다른 도구에서도 호출할 수 있게 했습니다.
 
-### 3. 도시 캐릭터 · 지자체 마스코트를 3D로 다시 세우기
+`Rust` `Heritrix` `WARC` `WACZ`
 
-수원이와 고양고양이를 Blender 4.2에서 프리미티브로 다시 만들고, GLB로 묶어 Three.js 뷰어에 올렸습니다. 받침대 위에서 숨쉬고, 기쁨·인사·수줍·놀람 모션으로 바뀌고, 전신 자세 10종을 넘겨 볼 수 있습니다. 공식 이미지를 텍스처로 쓰지 않고 공개된 정면과 측면, 매뉴얼의 비례를 보고 형태를 읽어 만들었습니다. 공식 배포처가 아닌 비공식 팬 프로젝트입니다.
+[CLI 릴리스 v0.1.0](https://github.com/hslcrb/wayglass/releases/tag/v0.1.0) · [소스](https://github.com/hslcrb/wayglass) · [개발기](https://github.com/hslcrb/wayglass/blob/main/docs/DEVLOG.md)
 
-`Blender 4.2` `GLB` `Three.js` `Cloudflare Pages`
-[라이브 뷰어](https://krcitychars.rhee.life) · [소스](https://github.com/hslcrb/korea-cities-characters) · [제작기](https://github.com/hslcrb/korea-cities-characters/blob/main/docs/DEVLOG.md) · MIT
+### 도시 캐릭터
 
-### 4. 폰트 스위쳐 · 파일을 올리지 않는 폰트 변환
+수원이와 고양고양이의 공개된 모습을 관찰해 Blender에서 입체로 다시 만들었습니다. 모델을 GLB로 내보내 Three.js 뷰어에 올리고, 인사와 기쁨 같은 동작을 버튼으로 바꿔 볼 수 있게 했습니다. 형태를 만드는 과정과 표정·움직임을 다듬은 기록을 함께 남긴 비공식 팬 프로젝트입니다.
 
-TTF, OTF, WOFF, WOFF2를 브라우저 안에서 서로 바꿉니다. 파일을 중계 서버로 보내지 않고, 확장자만 바꿔 되는 것처럼 보이게 하지도 않습니다. 원본 윤곽을 그대로 꺼내는 것을 기준으로 삼았고, TTF와 CFF 윤곽의 곡선은 다시 그리지 않습니다.
+`Blender` `GLB` `Three.js`
 
-`TypeScript` `Font` `Cloudflare Pages`
-[웹 앱](https://switcher.rhee.life/) · [소스](https://github.com/hslcrb/theswitcher) · [설계와 제약](https://github.com/hslcrb/theswitcher/blob/main/docs/ARCHITECTURE.ko.md) · MIT
+[3D 뷰어](https://krcitychars.rhee.life) · [소스](https://github.com/hslcrb/korea-cities-characters) · [제작기](https://github.com/hslcrb/korea-cities-characters/blob/main/docs/DEVLOG.md)
 
-### 5. JSONote · JSON 노트와 GitHub 동기화
+### The Switcher
 
-노트를 JSON 파일로 보관하고, 로컬 폴더에 두거나 GitHub 저장소로 동기화합니다. 외부 에이전트가 노트를 읽고 쓰는 MCP 경로도 함께 열어 두었습니다.
+TTF, OTF, WOFF, WOFF2를 파일 업로드 없이 브라우저에서 변환합니다. 폰트의 원래 윤곽을 유지하며 설치용과 웹용 형식을 오갈 수 있게 했습니다. TTF와 CFF의 곡선을 서로 다시 그리는 변환은 하지 않으며, 가능한 출력 형식을 화면과 문서에 구분해 안내합니다.
 
-`Next.js` `TypeScript` `MCP` `GitHub API`
-[웹 앱](https://jsonote.rheehose.com/) · [소스](https://github.com/hslcrb/jsonote) · Apache-2.0
+`TypeScript` `Font`
 
-### 6. HANBOM DATA · 교육 공공데이터를 REST와 MCP로
+[웹 앱](https://switcher.rhee.life/) · [소스](https://github.com/hslcrb/theswitcher) · [설계와 제약](https://github.com/hslcrb/theswitcher/blob/main/docs/ARCHITECTURE.ko.md)
 
-학교 공지 RSS 82곳, NEIS 데이터셋 4종, 대학 교육 정보 12개 기능을 한 사이트, REST, 그리고 읽기 전용 MCP 도구 78개로 묶었습니다. 에이전트가 데이터를 조회하는 경로에는 쓰기 권한을 두지 않았습니다. 학생이 만든 비공식 서비스이며 학교나 교육청이 운영하는 것이 아닙니다.
+### JSONote
 
-`TypeScript` `REST` `MCP` `공공데이터`
-[사이트](https://data.hanbom.rhee.life/) · [MCP 설정](https://data.hanbom.rhee.life/mcp-setup) · [소스](https://github.com/hslcrb/mcp-for-hanbom) · Apache-2.0
+노트를 JSON 파일로 보관하고, 로컬 폴더나 GitHub 저장소와 연결하는 작업공간입니다. 목록·표·보드로 내용을 정리하고 MCP 도구 연결도 다룹니다. 노트의 화면과 파일로 남는 구조를 함께 살펴보는 프로젝트입니다.
 
-## 만드는 범위
+`Next.js` `TypeScript` `GitHub API` `MCP`
 
-| 영역 | 하는 일 | 확인할 수 있는 곳 |
+[웹 앱](https://jsonote.rheehose.com/) · [소스](https://github.com/hslcrb/jsonote) · [개발 기록](https://github.com/hslcrb/jsonote/blob/main/docs/development/integrated-history.md)
+
+### HANBOM DATA
+
+교육 공공데이터를 웹 화면과 REST API, 읽기 전용 MCP로 연결합니다. 공지 RSS, 급식·시간표·학사일정, 대학 교육여건 자료를 조회할 수 있습니다. 공식 데이터의 출처와 조회 조건을 안내하는 비공식 서비스이며, 학교나 교육기관이 운영하는 서비스는 아닙니다.
+
+`TypeScript` `Next.js` `REST` `MCP`
+
+[사이트](https://data.hanbom.rhee.life/) · [MCP 연결](https://mcp.hanbom.rhee.life/mcp-setup) · [소스](https://github.com/hslcrb/mcp-for-hanbom) · [개발기](https://data.hanbom.rhee.life/development)
+
+## 기술을 쓰는 자리
+
+| 만드는 일 | 사용하는 도구와 기술 | 작업에서 확인하기 |
 | --- | --- | --- |
-| 화면 설계와 퍼블리싱 | Figma로 흐름과 상태를 설계하고 HTML·CSS·JavaScript·TypeScript로 구현합니다. 상태가 갈리는 화면은 상태 수만큼 그려 두고 구현합니다. | 폰트 스위쳐, JSONote, LabelStudio |
-| 브라우저 시스템 | 컴파일러, JVM, JDBC, 서블릿, WARC, 폰트 윤곽처럼 원래 브라우저 밖에서 돌던 것을 안으로 옮깁니다. | PlayTheClipse, Wayglass |
-| 3D | Blender 4.2로 모델링하고 GLB로 최적화해 Three.js와 Cloudflare Pages로 배포합니다. | 도시 캐릭터 |
-| AI 에이전트 | MCP 서버, 읽기 전용 도구 세트, 에이전트가 파싱하기 좋은 CLI를 직접 만듭니다. | HANBOM DATA, Wayglass, JSONote |
-| 보안 도구 | 암복호화 CLI, 침투 테스트 프레임워크 한국어화처럼 도구 수준의 작업을 합니다. | pycryptor-cli |
+| 화면 설계와 웹 구현 | Figma, HTML, CSS, JavaScript, TypeScript, React, Next.js | The Switcher, JSONote, IRIS |
+| 실행 환경과 파일 도구 | Java, WebAssembly, Rust, WARC/WACZ, 폰트 포맷 | PlayTheClipse, Wayglass, The Switcher |
+| 입체와 움직임 | Blender, GLB, Three.js | 도시 캐릭터 |
+| 데이터와 도구 연결 | REST API, MCP, GitHub API, Cloudflare | HANBOM DATA, JSONote, Wayglass |
 
 ## 그 밖의 작업
 
-- **[imchips](https://github.com/hslcrb/imchips)** · 여러 이미지를 한 번에 리사이즈하거나 다른 형식으로 저장하는 브라우저 이미지 작업실. 이미지 처리는 기기에서 끝납니다. [웹 앱](https://imchips.rhee.life/) · Apache-2.0
-- **[dayreco](https://github.com/hslcrb/dayreco)** · 행사 세션이나 회의를 브라우저에서 녹음하고 같은 기기에 저장합니다. 오디오를 서버로 보내지 않습니다. [웹 앱](https://dayreco.rhee.life/) · 소스 공개
-- **[Loadit](https://github.com/hslcrb/loadit)** · 다운로드, 선택 텍스트 저장, 여러 페이지를 한 HTML로 아카이빙하는 Chrome 확장. 소스 공개
-- **[pyflask_sleek-ytdownloader](https://github.com/hslcrb/pyflask_sleek-ytdownloader)** · Flask와 yt-dlp로 만든 유리질 스타일 미디어 아카이버. Apache-2.0
-- **[thedecoder](https://github.com/hslcrb/thedecoder)** · 어셈블리 디스어셈블러 IDE. 제어 흐름을 그림으로 보여줍니다. Apache-2.0
-- **[fontchanger](https://github.com/hslcrb/fontchanger)** · 안드로이드 시스템 글꼴을 교체하는 앱. Magisk, KernelSU, Samsung One UI FlipFont를 지원합니다. Apache-2.0
-- **[pycryptor-cli](https://github.com/hslcrb/pycryptor-cli)** · AES-256 암복호화 CLI. Termux에서도 돌아갑니다. MIT
-- **[LabelStudio](https://github.com/hslcrb/LabelStudio)** · FIG 호환 디자인 편집기. `.fig` 압축 파일과 Figma Cloud 문서를 불러오고, 로컬 미디어 보정과 코드 핸드오프까지 한 작업공간에 묶었습니다. TypeScript. 소스 공개
-- **[reisian](https://github.com/hslcrb/reisian)** · 코드 없이 화면을 조정해 사이트로 내보내는 로컬 우선 비주얼 스튜디오. Electron, React, TypeScript. MIT
-- **[must-have-love-ascii](https://github.com/hslcrb/must-have-love-ascii)** · 한국어 가사를 조선굴림체로 래스터화해 3D 아스키 아트 뮤직비디오로 만든 작품. MIT
+<details>
+<summary>파일 도구와 편집기, 시각 실험 더 보기</summary>
+
+- [imchips](https://github.com/hslcrb/imchips): 여러 이미지의 크기와 형식을 브라우저에서 바꾸는 작업실. [웹 앱](https://imchips.rhee.life/)
+- [dayreco](https://github.com/hslcrb/dayreco): 브라우저에서 녹음하고 같은 기기에 저장하는 도구. [웹 앱](https://dayreco.rhee.life/)
+- [Loadit](https://github.com/hslcrb/loadit): 다운로드, 선택 텍스트 저장, 페이지 아카이빙을 위한 Chrome 확장.
+- [LabelStudio](https://github.com/hslcrb/LabelStudio): FIG 호환 파일과 Figma 문서를 다루는 디자인 편집기.
+- [Reisian](https://github.com/hslcrb/reisian): 화면을 조정해 사이트로 내보내는 로컬 우선 비주얼 스튜디오.
+- [pyflask_sleek-ytdownloader](https://github.com/hslcrb/pyflask_sleek-ytdownloader): Flask와 yt-dlp로 만든 미디어 아카이버.
+- [thedecoder](https://github.com/hslcrb/thedecoder): 제어 흐름을 그림으로 보여 주는 어셈블리 디스어셈블러 IDE.
+- [fontchanger](https://github.com/hslcrb/fontchanger): 안드로이드 시스템 글꼴 교체 앱.
+- [pycryptor-cli](https://github.com/hslcrb/pycryptor-cli): Termux에서도 사용하는 AES-256 암복호화 CLI.
+- [must-have-love-ascii](https://github.com/hslcrb/must-have-love-ascii): 한글 글꼴을 래스터화해 3D 아스키 아트로 만든 뮤직비디오.
+
+[모든 저장소 보기](https://github.com/hslcrb?tab=repositories)
+
+</details>
+
+## 만드는 방식
+
+기기 안에서 처리할 수 있는 파일은 원격 처리 서버로 보내지 않는 방식을 먼저 살핍니다. 폰트 변환과 이미지 작업, 녹음 도구에서 그런 선택을 했습니다. 데이터가 어디로 가는지는 각 프로젝트의 구조와 개인정보 안내에 적습니다.
+
+도구를 만든 뒤에는 지원하는 형식과 아직 안 되는 것을 문서에 남깁니다. 작업을 이어받는 사람이나 도구가 같은 기준으로 다룰 수 있도록 JSON 출력, 종료 코드, 읽기 전용 API 같은 사용 방식을 정리합니다. 코드와 외부 자료의 출처·라이선스도 프로젝트별로 구분합니다.
 
 ## GitHub 활동
+
+<a href="https://github.com/hslcrb#contributions">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/contributions-2026-12-11-dark.svg">
+    <img src="./images/contributions-2026-12-11.svg" alt="2026년 12월 11일 GitHub 공식 기여 달력 스냅샷. 표시 기간 2025년 12월 7일부터 2026년 12월 11일까지, 총 29,521회." width="1200">
+  </picture>
+</a>
+
+2026년 12월 11일 공식 달력에서 읽은 기록입니다. 위 그림은 날짜가 고정된 스냅샷이며 자동 갱신되지 않습니다. [현재 기여 기록](https://github.com/hslcrb#contributions) · [날짜별 원자료](docs/profile/contributions-2026-12-11.json)
+
+<details>
+<summary>외부 서비스 활동 그래프 펼치기</summary>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=hslcrb&amp;hide_border=true&amp;background=00000000&amp;border=30363d&amp;stroke=58a6ff&amp;ring=58a6ff&amp;fire=ff7b72&amp;currStreakNum=ffffff&amp;currStreakLabel=58a6ff&amp;sideNums=58a6ff&amp;sideLabels=c9d1d9&amp;dates=8b949e">
-    <img alt="연속 커밋 기록: 총 기여 수와 현재 연속일, 최장 연속일" src="https://streak-stats.demolab.com/?user=hslcrb&amp;hide_border=true&amp;background=00000000&amp;border=d0d7de&amp;stroke=0969da&amp;ring=0969da&amp;fire=cf222e&amp;currStreakNum=1f2328&amp;currStreakLabel=0969da&amp;sideNums=0969da&amp;sideLabels=57606a&amp;dates=6e7781" height="165">
+    <img alt="GitHub 기여 누계와 현재·최장 연속 활동 기록" src="https://streak-stats.demolab.com/?user=hslcrb&amp;hide_border=true&amp;background=00000000&amp;border=d0d7de&amp;stroke=0969da&amp;ring=0969da&amp;fire=cf222e&amp;currStreakNum=1f2328&amp;currStreakLabel=0969da&amp;sideNums=0969da&amp;sideLabels=57606a&amp;dates=6e7781" height="165">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hslcrb&amp;bg_color=00000000&amp;color=8b949e&amp;line=58a6ff&amp;point=ffffff&amp;area=true&amp;area_color=1f6feb&amp;hide_border=true">
-    <img alt="최근 31일의 일별 기여 그래프" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hslcrb&amp;bg_color=00000000&amp;color=57606a&amp;line=0969da&amp;point=1f2328&amp;area=true&amp;area_color=54aeff&amp;hide_border=true">
+    <img alt="최근 31일의 일별 GitHub 기여 그래프" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hslcrb&amp;bg_color=00000000&amp;color=57606a&amp;line=0969da&amp;point=1f2328&amp;area=true&amp;area_color=54aeff&amp;hide_border=true">
   </picture>
 </p>
 
-숫자는 GitHub가 집계한 값입니다. [GitHub 공식 기여 기록 보기](https://github.com/hslcrb#contributions)
+GitHub 기여 데이터를 바탕으로 외부 서비스가 그리는 그래프입니다. 최신 집계는 [GitHub 공식 기여 기록](https://github.com/hslcrb#contributions)에서 볼 수 있습니다. 기여 수는 참여 기록이며 작업의 품질을 평가하는 점수로 쓰지 않습니다.
 
-[프로필 저장소 개발기](docs/devlog/README.md)
-
-## 만드는 방식
-
-1. **기기에서 끝낼 수 있으면 서버를 두지 않습니다.** 이미지, 폰트, 녹음, 컴파일이 그렇습니다. 서버가 없으면 개인정보가 새어 나갈 곳도 없습니다.
-2. **한계를 먼저 씁니다.** 안 되는 것, 검증하지 않은 것, 지원하지 않는 형식을 README 첫머리에 적습니다. 지키지 못할 약속을 기능 목록에 넣지 않습니다.
-3. **도구는 사람과 에이전트가 같은 방식으로 부를 수 있게 만듭니다.** `--json` 출력, 고정된 종료 코드, 읽기 전용 MCP 도구처럼 양쪽이 같은 계약을 씁니다.
-4. **라이선스를 붙입니다.** 공개한 코드에는 MIT, Apache-2.0, EPL-2.0 중 하나를 골라 명시합니다.
+</details>
 
 ## In English
 
-I'm Rheehose (Lee Hose). I design interfaces in Figma and build tools that run entirely in the browser: an Eclipse workbench with a Wasm Java compiler, an Oracle compatible student database and JSP; a WARC/WACZ web archiver whose core is written in Rust; a font converter that never uploads your files; and a Three.js viewer for Korean city mascots I remodeled in Blender.
+I'm Rheehose, a developer and designer who builds interfaces, browser tools, and local utilities. My projects include a browser-based Java/JSP workbench, a Rust web archiver, a font converter that processes files on your device, and 3D studies of Korean city characters.
 
-Every project README states what works, what was verified, and what does not work yet, before it claims to be finished.
+I keep development notes alongside the work: what changed, why I changed it, and what I checked. Explore the projects above or visit [my portfolio](https://iristheme.rhee.life/).
 
-<sub>© 2026 Rhee Creative</sub>
+---
 
-# #NO_WAR
-# #YES_PEACE
-# #ONLY_LOVE
+[프로필 개발기](docs/devlog/README.md) · [모든 저장소](https://github.com/hslcrb?tab=repositories)
+
+<sub>가능성을 구현하는 Creator<br>#NO_WAR &nbsp; #YES_PEACE &nbsp; #ONLY_LOVE<br>© 2026 Rhee Creative</sub>
