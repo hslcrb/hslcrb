@@ -5,8 +5,8 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-source = json.loads((ROOT / 'source/contributions-2026-12-11.json').read_text())
+ROOT = Path(__file__).resolve().parents[1]
+source = json.loads((ROOT / 'docs/profile/contributions-2026-12-11.json').read_text())
 days = source['days']
 assert len({d['date'] for d in days}) == len(days)
 first, last = (dt.date.fromisoformat(days[i]['date']) for i in (0, -1))
@@ -42,5 +42,5 @@ for suffix, t in themes.items():
     out.append(f'<text x="906" y="305" font-size="17" fill="{t["muted"]}">Less</text>')
     for level,color in enumerate(t['colors']):out.append(f'<rect x="{953+level*24}" y="288" width="18" height="18" rx="3" fill="{color}"/>')
     out.append(f'<text x="1088" y="305" font-size="17" fill="{t["muted"]}">More</text></g></svg>')
-    path=ROOT/'output/images'/f'contributions-2026-12-11{suffix}.svg';path.write_text('\n'.join(out)+'\n')
+    path=ROOT/'images'/f'contributions-2026-12-11{suffix}.svg';path.write_text('\n'.join(out)+'\n')
 print(json.dumps({'source':source['source'],'days':len(days),'total':total,'active_days':sum(c>0 for c in counts),'max_day':max(counts),'status':'source total, dates and intensity levels validated'},ensure_ascii=False))
