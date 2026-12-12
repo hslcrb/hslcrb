@@ -1,6 +1,6 @@
 <h1 align="center">
   STOP ASIAN HATE<br>
-  NO ONE IS AN OBJECT OF HATRED.
+  NO ONE SHOULD BE TARGETED FOR WHO THEY ARE.
 </h1>
 
 <p align="center">
