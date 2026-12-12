@@ -1,3 +1,8 @@
+<h1 align="center>
+  STOP ASIAN HATE
+  NO ONE IS AN OBJECT OF HATRED.
+</h1>
+
 <p align="center">
   <a href="https://rheehose.com/"><strong>리라이프</strong></a> ·
   <a href="https://rhee.life/"><strong>리메인</strong></a> ·
