@@ -1,5 +1,5 @@
 <h1 align="center">
-  STOP ASIAN HATE
+  STOP ASIAN HATE<br>
   NO ONE IS AN OBJECT OF HATRED.
 </h1>
 
