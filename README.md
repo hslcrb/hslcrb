@@ -6,7 +6,8 @@
 <p align="center">
   <a href="https://rheehose.com/"><strong>리라이프</strong></a> ·
   <a href="https://rhee.life/"><strong>리메인</strong></a> ·
-  <a href="https://iristheme.rhee.life/"><strong>더 아이리스 플랫폼</strong></a>
+  <a href="https://iristheme.rhee.life/"><strong>더 아이리스 플랫폼</strong></a> ·
+  <a href="https://blog.rhee.life/"><strong>아이리스 블로그(저널)</strong></a>
 </p>
 
 <p align="center">
@@ -29,7 +30,7 @@ Figma로 흐름을 그리고 코드로 구현합니다. Java 실습 환경을 �
 
 결과물 옆에는 개발기를 남깁니다. 무엇을 바꿨는지, 어떤 선택을 했는지, 어디까지 확인했는지 함께 볼 수 있도록 하기 위해서입니다. 만들어 둔 것과 다시 고쳐 온 과정을 이곳에 모았습니다.
 
-[대표 작업](#대표-작업) · [포트폴리오](https://iristheme.rhee.life/) · [기록](https://www.rheehose.com/blog) · [연락](https://www.rheehose.com/contact)
+[대표 작업](#대표-작업) · [포트폴리오](https://iristheme.rhee.life/) · [기록](https://www.rheehose.com/blog) · [연락](https://www.rheehose.com/contact) · [LinkedIn](https://www.linkedin.com/in/rheehose) · [rheehose@rheehose.com](mailto:rheehose@rheehose.com)
 
 ## 대표 작업
 
