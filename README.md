@@ -1,6 +1,6 @@
 <h1 align="center">
-  STOP ASIAN HATE<br>
-  NO ONE SHOULD BE TARGETED FOR WHO THEY ARE.
+  there's place in your heart<br>
+  an i knoew that is is love
 </h1>
 
 <p align="center">
