@@ -3,6 +3,13 @@
   And I know that it is love
 </h1>
 
+<h1>조국을 위해 복무</h1>
+<h1>할 수 있는 최대한의 헌신을 향해</h1>
+<h1>먼저 지능을 확보하고, 모든 것을 해결하며</h1>
+<h1>마음부터 하늘까지, 슬픔부터 영원까지</h1>
+<h1>연대, 협력, 평화, 일기일회의 정신으로</h1>
+<h1>누구도 간 적 없는 길을, 이제 간다.</h1>
+
 <p align="center">
   <a href="https://rheehose.com/"><strong>리라이프</strong></a> ·
   <a href="https://rhee.life/"><strong>리메인</strong></a> ·
