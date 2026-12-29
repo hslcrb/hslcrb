@@ -1,6 +1,6 @@
 <h1 align="center">
-  there's place in your heart<br>
-  and i know that is is love
+  There's a place in your heart<br>
+  And I know that it is love
 </h1>
 
 <p align="center">
